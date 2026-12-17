@@ -5,6 +5,10 @@ import streamlit as st
 
 st.set_page_config(page_title="Hein Ko CS 300-Fall26 Final Project", page_icon="💳")
 st.title("Credit card customer clusters")
+st.sidebar.image("Secondary Logo_vertical-01.png")
+st.sidebar.markdown("Name - Hein Ko Ko Oo")
+st.sidebar.markdown("Student ID - PIUS20240075")
+st.sidebar.markdown("Class - CS300-Fall 26")
 st.write("Which customers use their cards in similar ways? Try a profile to find its closest K-Means group.")
 
 # 1. Load the two objects saved by the notebook.
