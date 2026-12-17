@@ -3,8 +3,7 @@ import pickle
 import pandas as pd
 import streamlit as st
 
-st.set_page_config(page_title="Hein Ko CS 300-Fall26 Final Project", page_icon="💳")
-st.title("Credit card customer clusters")
+st.title("CS 300-Fall26 Final Project - Credit card customer clusters")
 st.sidebar.image("Secondary Logo_vertical-01.png")
 st.sidebar.markdown("Name - Hein Ko Ko Oo")
 st.sidebar.markdown("Student ID - PIUS20240075")
